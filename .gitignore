@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+weather_env/
+
+# Environment files
+.env
+
+# Streamlit
+.streamlit/
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
